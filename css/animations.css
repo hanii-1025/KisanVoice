@@ -1,0 +1,237 @@
+/* ==========================================
+   KISAN VOICE ANIMATIONS
+========================================== */
+
+
+/* Hero content entrance */
+
+.hero-content {
+
+    animation: heroEnter 1s ease both;
+
+}
+
+
+@keyframes heroEnter {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* Sun */
+
+.sun {
+
+    animation: sunGlow 4s ease-in-out infinite alternate;
+
+}
+
+
+@keyframes sunGlow {
+
+    from {
+
+        transform: scale(1);
+
+    }
+
+    to {
+
+        transform: scale(1.08);
+
+    }
+
+}
+
+
+/* Clouds */
+
+.cloud-one {
+
+    animation: cloudMove 18s linear infinite;
+
+}
+
+
+.cloud-two {
+
+    animation: cloudMove 24s linear infinite reverse;
+
+}
+
+
+@keyframes cloudMove {
+
+    0% {
+
+        transform: translateX(-30px);
+
+    }
+
+    50% {
+
+        transform: translateX(30px);
+
+    }
+
+    100% {
+
+        transform: translateX(-30px);
+
+    }
+
+}
+
+
+/* Leaves */
+
+.leaf-one {
+
+    animation: leafMove 5s ease-in-out infinite;
+
+}
+
+
+.leaf-two {
+
+    animation: leafMove 7s ease-in-out infinite reverse;
+
+}
+
+
+.leaf-three {
+
+    animation: leafMove 6s ease-in-out infinite;
+
+}
+
+
+@keyframes leafMove {
+
+    0%, 100% {
+
+        transform:
+            translateY(0)
+            rotate(-5deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-25px)
+            rotate(15deg);
+
+    }
+
+}
+
+
+/* Command cards */
+
+.command-card {
+
+    animation: cardEnter 0.6s ease both;
+
+}
+
+
+.command-card:nth-child(2) {
+
+    animation-delay: 0.08s;
+
+}
+
+
+.command-card:nth-child(3) {
+
+    animation-delay: 0.16s;
+
+}
+
+
+.command-card:nth-child(4) {
+
+    animation-delay: 0.24s;
+
+}
+
+
+.command-card:nth-child(5) {
+
+    animation-delay: 0.32s;
+
+}
+
+
+.command-card:nth-child(6) {
+
+    animation-delay: 0.40s;
+
+}
+
+
+@keyframes cardEnter {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* Mic idle */
+
+.mic-button:not(.listening) {
+
+    animation: micIdle 2.5s ease-in-out infinite;
+
+}
+
+
+@keyframes micIdle {
+
+    0%,100% {
+
+        box-shadow:
+            0 18px 40px rgba(28,86,35,0.35),
+            0 0 0 12px rgba(76,175,80,0.12);
+
+    }
+
+    50% {
+
+        box-shadow:
+            0 18px 45px rgba(28,86,35,0.42),
+            0 0 0 20px rgba(76,175,80,0.04);
+
+    }
+
+}

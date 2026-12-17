@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kisan Voice | Bhoomi Voice</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/animations.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ==========================================
+         LOADING SCREEN
+    =========================================== -->
+
+    <div id="loader">
+
+        <div class="loader-box">
+
+            <div class="loader-logo">
+                🌾
+            </div>
+
+            <h1>
+                Kisan Voice
+            </h1>
+
+            <p>
+                Initializing Bhoomi Voice...
+            </p>
+
+            <div class="loading-track">
+
+                <div class="loading-progress"></div>
+
+            </div>
+
+            <span class="loader-status">
+                Preparing your farming assistant
+            </span>
+
+        </div>
+
+    </div>
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span class="logo-icon">🌾</span>
+
+        <span>Kisan Voice</span>
+
+    </div>
+
+
+    <nav>
+
+        <a href="#home"
+           class="nav-link active"
+           data-en="Home"
+           data-ta="முகப்பு">
+            Home
+        </a>
+
+        <a href="#features"
+           class="nav-link"
+           data-en="Features"
+           data-ta="அம்சங்கள்">
+            Features
+        </a>
+
+        <a href="#about"
+           class="nav-link"
+           data-en="About"
+           data-ta="எங்களைப் பற்றி">
+            About
+        </a>
+
+        <a href="#contact"
+           class="nav-link"
+           data-en="Contact"
+           data-ta="தொடர்பு">
+            Contact
+        </a>
+
+    </nav>
+
+
+    <div class="language-box">
+
+        <i class="fa-solid fa-language"></i>
+
+        <select id="languageSelector">
+
+            <option value="en">
+                English
+            </option>
+
+            <option value="ta">
+                தமிழ்
+            </option>
+
+        </select>
+
+    </div>
+
+</header>
+
+
+
+    <!-- ==========================================
+         HERO SECTION
+    =========================================== -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+
+            <!-- Background decorations -->
+
+            <div class="sun"></div>
+
+            <div class="cloud cloud-one">
+                ☁️
+            </div>
+
+            <div class="cloud cloud-two">
+                ☁️
+            </div>
+
+
+            <div class="leaf leaf-one">
+                🍃
+            </div>
+
+            <div class="leaf leaf-two">
+                🌿
+            </div>
+
+            <div class="leaf leaf-three">
+                🍃
+            </div>
+
+
+            <!-- Hero content -->
+
+            <div class="hero-content">
+
+
+                <div class="welcome-badge">
+
+                    <span class="online-dot"></span>
+
+                    <span data-en="AI-powered farming assistant"
+                          data-ta="AI மூலம் இயங்கும் விவசாய உதவியாளர்">
+
+                        AI-powered farming assistant
+
+                    </span>
+
+                </div>
+
+
+                <h1 class="hero-title">
+
+                    <span>Kisan</span>
+
+                    <strong>Voice</strong>
+
+                </h1>
+
+
+                <h2 class="hero-tagline"
+                    data-en="Speak. Grow. Prosper."
+                    data-ta="பேசுங்கள். வளருங்கள். வளம் பெறுங்கள்.">
+
+                    Speak. Grow. Prosper.
+
+                </h2>
+
+
+                <p class="hero-description"
+                   data-en="Meet Bhoomi Voice — your smart farming companion. Ask questions, get farming information and make better decisions using just your voice."
+                   data-ta="Bhoomi Voice-ஐ சந்தியுங்கள் — உங்கள் புத்திசாலியான விவசாய துணை. கேள்விகளைக் கேட்டு, விவசாய தகவல்களைப் பெற்று, உங்கள் குரல் மூலம் சிறந்த முடிவுகளை எடுங்கள்.">
+
+                    Meet <b>Bhoomi Voice</b> —
+                    your smart farming companion.
+                    Ask questions, get farming information
+                    and make better decisions using just your voice.
+
+                </p>
+
+
+
+                <!-- ==========================================
+                     BHOOMI VOICE
+                =========================================== -->
+
+                <div class="bhoomi-container">
+
+
+                    <div class="bhoomi-name">
+
+                        <span class="bhoomi-status"></span>
+
+                        <i class="fa-solid fa-robot"></i>
+
+                        <span>Bhoomi Voice</span>
+
+                    </div>
+
+
+                    <div class="mic-area">
+
+
+                        <div class="sound-ring ring-1"></div>
+
+                        <div class="sound-ring ring-2"></div>
+
+                        <div class="sound-ring ring-3"></div>
+
+
+                        <button id="micButton"
+                                class="mic-button"
+                                aria-label="Start voice assistant">
+
+                            <i class="fa-solid fa-microphone"></i>
+
+                        </button>
+
+
+                    </div>
+
+
+                    <h3 id="voiceStatus"
+                        data-en="Tap the microphone and speak"
+                        data-ta="மைக்ரோஃபோனை அழுத்தி பேசுங்கள்">
+
+                        Tap the microphone and speak
+
+                    </h3>
+
+
+                    <p class="voice-hint"
+                       data-en="No typing required • Just speak naturally"
+                       data-ta="டைப் செய்ய தேவையில்லை • இயல்பாக பேசுங்கள்">
+
+                        No typing required • Just speak naturally
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- ==========================================
+                     QUICK COMMANDS
+                =========================================== -->
+
+                <div class="quick-commands">
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            🌦️
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Weather"
+                                    data-ta="வானிலை">
+
+                                Weather
+
+                            </strong>
+
+                            <small data-en="Check weather"
+                                   data-ta="வானிலையை அறிய">
+
+                                Check weather
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            🌱
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Soil"
+                                    data-ta="மண்">
+
+                                Soil
+
+                            </strong>
+
+                            <small data-en="Soil moisture"
+                                   data-ta="மண் ஈரப்பதம்">
+
+                                Soil moisture
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            🌾
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Crop AI"
+                                    data-ta="பயிர் AI">
+
+                                Crop AI
+
+                            </strong>
+
+                            <small data-en="Crop suggestion"
+                                   data-ta="பயிர் பரிந்துரை">
+
+                                Crop suggestion
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            💰
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Market"
+                                    data-ta="சந்தை">
+
+                                Market
+
+                            </strong>
+
+                            <small data-en="Market prices"
+                                   data-ta="சந்தை விலை">
+
+                                Market prices
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            🏛️
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Schemes"
+                                    data-ta="திட்டங்கள்">
+
+                                Schemes
+
+                            </strong>
+
+                            <small data-en="Government schemes"
+                                   data-ta="அரசு திட்டங்கள்">
+
+                                Government schemes
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+
+                    <button class="command-card">
+
+                        <span class="command-icon">
+                            🚨
+                        </span>
+
+                        <span>
+
+                            <strong data-en="Help"
+                                    data-ta="உதவி">
+
+                                Help
+
+                            </strong>
+
+                            <small data-en="Quick support"
+                                   data-ta="விரைவான உதவி">
+
+                                Quick support
+
+                            </small>
+
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+             FEATURES
+        =========================================== -->
+
+<!-- ==========================================
+     FEATURES
+=========================================== -->
+
+<section class="features-section" id="features">
+
+    <div class="section-heading">
+
+        <span data-en="SMART FARMING"
+              data-ta="ஸ்மார்ட் விவசாயம்">
+            SMART FARMING
+        </span>
+
+        <h2>
+            <span data-en="Everything you need,"
+                  data-ta="உங்களுக்கு தேவையான அனைத்தும்,">
+                Everything you need,
+            </span>
+            <b data-en="just by speaking."
+               data-ta="பேசுவதன் மூலம்.">
+                just by speaking.
+            </b>
+        </h2>
+
+        <p data-en="Kisan Voice brings essential farming information closer to every farmer."
+           data-ta="Kisan Voice முக்கியமான விவசாய தகவல்களை ஒவ்வொரு விவசாயிக்கும் எளிதாக கொண்டு வருகிறது.">
+            Kisan Voice brings essential farming information closer to every farmer.
+        </p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">🌦️</div>
+
+            <h3 data-en="Weather Intelligence"
+                data-ta="வானிலை தகவல்">
+                Weather Intelligence
+            </h3>
+
+            <p data-en="Get weather information through your voice."
+               data-ta="உங்கள் குரல் மூலம் வானிலை தகவல்களைப் பெறுங்கள்.">
+                Get weather information through your voice.
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">🌱</div>
+
+            <h3 data-en="Soil Moisture"
+                data-ta="மண் ஈரப்பதம்">
+                Soil Moisture
+            </h3>
+
+            <p data-en="Understand soil moisture and irrigation needs."
+               data-ta="மண் ஈரப்பதம் மற்றும் பாசன தேவைகளை அறிந்து கொள்ளுங்கள்.">
+                Understand soil moisture and irrigation needs.
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">🌾</div>
+
+            <h3 data-en="Crop Recommendation"
+                data-ta="பயிர் பரிந்துரை">
+                Crop Recommendation
+            </h3>
+
+            <p data-en="Get smart crop suggestions based on farming conditions."
+               data-ta="விவசாய நிலைமைகளின் அடிப்படையில் சிறந்த பயிர் பரிந்துரைகளைப் பெறுங்கள்.">
+                Get smart crop suggestions based on farming conditions.
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">💰</div>
+
+            <h3 data-en="Market Prices"
+                data-ta="சந்தை விலைகள்">
+                Market Prices
+            </h3>
+
+            <p data-en="Check crop market prices without typing."
+               data-ta="டைப் செய்யாமல் பயிர்களின் சந்தை விலைகளை அறியுங்கள்.">
+                Check crop market prices without typing.
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">🏛️</div>
+
+            <h3 data-en="Government Schemes"
+                data-ta="அரசு திட்டங்கள்">
+                Government Schemes
+            </h3>
+
+            <p data-en="Discover useful schemes and farmer benefits."
+               data-ta="பயனுள்ள அரசு திட்டங்கள் மற்றும் விவசாயி நலன்களை அறிந்து கொள்ளுங்கள்.">
+                Discover useful schemes and farmer benefits.
+            </p>
+
+        </div>
+
+
+        <div class="feature-box">
+
+            <div class="feature-icon">🐛</div>
+
+            <h3 data-en="Crop Health"
+                data-ta="பயிர் ஆரோக்கியம்">
+                Crop Health
+            </h3>
+
+            <p data-en="Future-ready disease and pest assistance."
+               data-ta="நோய் மற்றும் பூச்சி பிரச்சினைகளை கண்டறிய உதவும் வசதி.">
+                Future-ready disease and pest assistance.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+<!-- ==========================================
+     PEST & CROP DISEASE DETECTION
+=========================================== -->
+
+<section class="pest-section" id="pest">
+
+    <div class="section-heading">
+
+        <span data-en="SMART CROP HEALTH"
+              data-ta="ஸ்மார்ட் பயிர் ஆரோக்கியம்">
+            SMART CROP HEALTH
+        </span>
+
+        <h2>
+            <span data-en="Detect crop problems"
+                  data-ta="பயிர் பிரச்சினைகளை கண்டறியுங்கள்">
+                Detect crop problems
+            </span>
+            <b data-en="with a picture."
+               data-ta="ஒரு புகைப்படத்தின் மூலம்.">
+                with a picture.
+            </b>
+        </h2>
+
+        <p data-en="Take a photo of your affected crop or leaf and let Kisan Voice help identify possible pests and diseases."
+           data-ta="பாதிக்கப்பட்ட பயிர் அல்லது இலையின் புகைப்படத்தை எடுத்து, சாத்தியமான பூச்சிகள் மற்றும் நோய்களை கண்டறிய Kisan Voice-ஐ பயன்படுத்துங்கள்.">
+            Take a photo of your affected crop or leaf
+            and let Kisan Voice help identify possible
+            pests and diseases.
+        </p>
+
+    </div>
+
+
+    <div class="pest-container">
+
+
+        <!-- Upload Area -->
+
+        <div class="pest-upload-card">
+
+            <div class="upload-icon">
+                🐛
+            </div>
+
+            <h3 data-en="Pest & Disease Detection"
+                data-ta="பூச்சி மற்றும் நோய் கண்டறிதல்">
+                Pest & Disease Detection
+            </h3>
+
+            <p data-en="Upload a clear photo of the affected leaf or crop."
+               data-ta="பாதிக்கப்பட்ட இலை அல்லது பயிரின் தெளிவான புகைப்படத்தை பதிவேற்றுங்கள்.">
+                Upload a clear photo of the affected
+                leaf or crop.
+            </p>
+
+            <label for="cropImage" class="upload-button">
+
+                <i class="fa-solid fa-camera"></i>
+
+                <span data-en="Upload Crop Photo"
+                      data-ta="பயிர் புகைப்படத்தை பதிவேற்றவும்">
+                    Upload Crop Photo
+                </span>
+
+            </label>
+
+            <input
+                type="file"
+                id="cropImage"
+                accept="image/*"
+                hidden
+            >
+
+            <span class="upload-hint"
+                  data-en="JPG, PNG • Clear crop image recommended"
+                  data-ta="JPG, PNG • தெளிவான பயிர் புகைப்படம் பரிந்துரைக்கப்படுகிறது">
+                JPG, PNG • Clear crop image recommended
+            </span>
+
+        </div>
+
+
+        <!-- Preview / Result -->
+
+        <div class="pest-result-card">
+
+            <div class="result-top">
+
+                <span class="result-badge"
+                      data-en="AI CROP HEALTH"
+                      data-ta="AI பயிர் ஆரோக்கியம்">
+                    AI CROP HEALTH
+                </span>
+
+                <span class="result-status"
+                      data-en="● Ready"
+                      data-ta="● தயார்">
+                    ● Ready
+                </span>
+
+            </div>
+
+
+            <div id="imagePreview" class="image-preview">
+
+                <div class="preview-placeholder">
+
+                    <span>🌿</span>
+
+                    <p data-en="Your crop image will appear here"
+                       data-ta="உங்கள் பயிர் புகைப்படம் இங்கே தோன்றும்">
+                        Your crop image will appear here
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div id="pestResult" class="pest-result">
+
+                <h3 data-en="Waiting for crop image"
+                    data-ta="பயிர் புகைப்படத்திற்காக காத்திருக்கிறது">
+                    Waiting for crop image
+                </h3>
+
+                <p data-en="Upload an image to begin detection."
+                   data-ta="கண்டறிதலை தொடங்க ஒரு புகைப்படத்தை பதிவேற்றுங்கள்.">
+                    Upload an image to begin detection.
+                </p>
+
+            </div>
+
+
+            <button
+    id="detectPestButton"
+    class="detect-button"
+    disabled
+    data-en="Detect Pest / Disease"
+    data-ta="பூச்சி / நோயை கண்டறியவும்"
+>
+    <i class="fa-solid fa-microscope"></i>
+    Detect Pest / Disease
+</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Voice connection -->
+
+    <div class="pest-voice-note">
+
+        <span>🎤</span>
+
+        <p>
+            <strong>Bhoomi Voice</strong>
+
+            <span data-en=" can explain the detected problem in simple language."
+                  data-ta=" கண்டறியப்பட்ட பிரச்சினையை எளிய மொழியில் விளக்க முடியும்.">
+                can explain the detected problem
+                in simple language.
+            </span>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     ABOUT
+=========================================== -->
+
+<section class="about-section" id="about">
+
+    <div class="about-card">
+
+        <div class="about-icon">
+            🌱
+        </div>
+
+        <div>
+
+            <span class="section-mini-title"
+                  data-en="WHY KISAN VOICE?"
+                  data-ta="ஏன் கிசான் வாய்ஸ்?">
+                WHY KISAN VOICE?
+            </span>
+
+            <h2 data-en="Farming information should be accessible to everyone."
+                data-ta="விவசாய தகவல்கள் அனைவருக்கும் எளிதாக கிடைக்க வேண்டும்.">
+                Farming information
+                should be accessible to everyone.
+            </h2>
+
+            <p data-en="Many farmers face difficulties with typing, reading and navigating complicated digital platforms. Kisan Voice puts voice at the centre of the experience."
+               data-ta="பல விவசாயிகள் டைப் செய்வது, படிப்பது மற்றும் சிக்கலான டிஜிட்டல் தளங்களை பயன்படுத்துவதில் சிரமங்களை சந்திக்கின்றனர். Kisan Voice குரலை அனுபவத்தின் மையமாகக் கொண்டுள்ளது.">
+                Many farmers face difficulties with typing,
+                reading and navigating complicated digital
+                platforms. Kisan Voice puts voice at the
+                centre of the experience.
+            </p>
+
+            <p data-en="Simply press the microphone, speak naturally and let Bhoomi Voice help."
+               data-ta="மைக்ரோஃபோனை அழுத்தி இயல்பாக பேசுங்கள். Bhoomi Voice உங்களுக்கு உதவும்.">
+                Simply press the microphone,
+                speak naturally and let
+                <b>Bhoomi Voice</b> help.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    </main>
+<!-- ==========================================
+     CONTACT
+=========================================== -->
+
+<section class="contact-section" id="contact">
+
+    <span class="section-mini-title"
+          data-en="KISAN VOICE"
+          data-ta="கிசான் வாய்ஸ்">
+        KISAN VOICE
+    </span>
+
+    <h2>
+        <span data-en="Built for farmers."
+              data-ta="விவசாயிகளுக்காக உருவாக்கப்பட்டது.">
+            Built for farmers.
+        </span>
+        <br>
+        <span data-en="Powered by voice."
+              data-ta="குரலால் இயக்கப்படுகிறது.">
+            Powered by voice.
+        </span>
+    </h2>
+
+    <p data-en="A voice-first digital farming experience designed to make technology simpler."
+       data-ta="தொழில்நுட்பத்தை எளிமையாக்கும் வகையில் உருவாக்கப்பட்ட குரல் சார்ந்த டிஜிட்டல் விவசாய அனுபவம்.">
+        A voice-first digital farming experience
+        designed to make technology simpler.
+    </p>
+
+</section>
+
+
+    <script src="js/weather.js"></script>
+    <script src="js/main.js"></script>  
+
+</body>
+
+</html>

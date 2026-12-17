@@ -1,0 +1,5 @@
+[build]
+  functions = "server/netlify/functions"
+
+[dev]
+  envFiles = ["server/.env"]
